@@ -1,0 +1,32 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1",
+	"FriendlyName": "Mesh Optimizer",
+	"Description": "Mesh optimization (vertex cache / overdraw / vertex fetch) and LOD generation powered by zeux/meshoptimizer.",
+	"Category": "Optimization",
+	"CreatedBy": "Aleksey Karpov (IchiQ)",
+    "CreatedByURL": "https://github.com/alex-IchiQ",
+    "DocsURL": "https://github.com/alex-IchiQ/UE-MeshOptimizer#readme",
+	"MarketplaceURL": "",
+    "SupportURL": "https://github.com/alex-IchiQ/UE-MeshOptimizer/issues",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "MeshOptimizerRuntime",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64", "Mac", "Linux" ]
+		},
+		{
+			"Name": "MeshOptimizerEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64", "Mac", "Linux" ]
+		}
+	]
+}
