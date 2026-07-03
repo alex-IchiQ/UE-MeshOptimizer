@@ -1,4 +1,8 @@
-# Mesh Optimizer for Unreal Engine
+<p align="center">
+  <img src="Resources/Cover.png" alt="Streaming Tuner" width="100%">
+</p>
+
+<h1 align="center">Unreal Mesh Optimization Pipeline</h1>
 
 A UE 5.8 plugin that vendors [`zeux/meshoptimizer`](https://github.com/zeux/meshoptimizer) (MIT)
 **unchanged** and wraps its C API in a modern, idiomatic C++ facade — plus a worked example of
